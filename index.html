@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EXIN SIAM™ Foundation in Arabic | Coming soon</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat/500.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat/600.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat/800.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-arabic/400.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-arabic/600.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-arabic/700.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono/500.css" media="print" onload="this.media='all'">
+<!-- Analytics: paste your GA4 / Tag Manager snippet here. Events are pushed to window.dataLayer. -->
+<style>
+  /* ===== EXIN palette (from exin.com) ===== */
+  :root{
+    --navy:#0d2957;
+    --blue:#459bda;
+    --bg:#f9f9f9;
+    --grid:#e7edf4;
+    --ink:#0d2957;
+    --muted:#4a5d80;
+    --line:#dde4ee;
+    --white:#ffffff;
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;color:var(--ink);background:var(--bg);line-height:1.65;
+    font-family:"IBM Plex Sans Arabic","Montserrat",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;}
+  html[lang="en"] body{font-family:"Montserrat","IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",sans-serif;}
+  h1,h2,h3{font-weight:800;letter-spacing:-.01em;color:var(--navy)}
+  html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3{font-weight:700;letter-spacing:0}
+  a{color:var(--blue)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  .grid-bg{background-color:var(--bg);
+    background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+    background-size:56px 56px}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:10;background:var(--white);border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .logo{font-family:"Montserrat",sans-serif;font-weight:800;font-size:28px;letter-spacing:.02em;color:var(--navy);text-decoration:none;direction:ltr}
+  .logo img{display:block;height:44px;width:auto}
+  .lang-toggle{border:1.5px solid var(--navy);background:var(--white);border-radius:999px;padding:7px 18px;font:inherit;font-size:14px;font-weight:600;cursor:pointer;color:var(--navy)}
+  .lang-toggle:hover{background:var(--navy);color:var(--white)}
+
+  /* Hero */
+  .hero{padding:96px 0 104px;text-align:center;border-bottom:1px solid var(--line)}
+  .tag{display:inline-flex;border:2px solid var(--navy);margin-bottom:36px;font-family:"JetBrains Mono","IBM Plex Sans Arabic",monospace;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+  html[lang="ar"] .tag{font-family:"IBM Plex Sans Arabic",sans-serif;letter-spacing:0;font-size:15px;font-weight:600}
+  .tag span{padding:9px 16px}
+  .tag-a{background:var(--navy);color:var(--white)}
+  .tag-b:empty{display:none}
+  .tag-b{background:var(--white);color:var(--navy)}
+  .hero h1{font-size:clamp(38px,6.4vw,80px);line-height:1.08;margin:0 auto 28px;max-width:1000px}
+  html[lang="ar"] .hero h1{line-height:1.3}
+  .hero h1 .accent{color:var(--blue)}
+  .hero p{font-size:20px;max-width:720px;margin:0 auto 40px;color:var(--navy);font-weight:500}
+  .cta-row{display:flex;gap:18px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;background:var(--blue);color:var(--white);text-decoration:none;padding:16px 36px;border-radius:999px;border:2px solid var(--blue);font:inherit;font-weight:700;cursor:pointer;font-size:18px;transition:filter .15s,background .15s,color .15s}
+  .btn:hover{filter:brightness(1.07)}
+  .btn-outline{background:transparent;color:var(--navy);border-color:var(--navy)}
+  .btn-outline:hover{background:var(--navy);color:var(--white);filter:none}
+
+  /* Sections */
+  section{padding:88px 0;background:var(--bg)}
+  h2{font-size:clamp(28px,3.4vw,40px);line-height:1.2;margin:0 0 14px}
+  .lead{color:var(--muted);margin:0 0 44px;max-width:680px;font-size:18px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+  .card{border:1px solid var(--line);border-radius:var(--radius);padding:28px;background:var(--white)}
+  .icon{width:48px;height:48px;border-radius:12px;background:#e9f3fb;display:grid;place-items:center;margin-bottom:18px;color:var(--blue)}
+  .card h3{margin:0 0 8px;font-size:19px}
+  .card p{margin:0;color:var(--muted);font-size:15px}
+
+  .market{background:var(--navy);color:var(--white)}
+  .market h2{color:var(--white)}
+  .market .lead{color:#c3d2ea}
+  .stat{border-top:3px solid var(--blue);padding-top:20px}
+  .stat .big{font-family:"Montserrat","IBM Plex Sans Arabic",sans-serif;font-size:36px;font-weight:800;line-height:1.2;margin-bottom:10px;unicode-bidi:plaintext;color:var(--white)}
+  html[dir="rtl"] .stat .big{text-align:right}
+  .stat p{margin:0;color:#c3d2ea;font-size:15px}
+
+  .facts{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .fact{text-align:center;padding:26px;background:var(--bg);border-radius:var(--radius);border:1px solid var(--line)}
+  .fact .num{font-family:"Montserrat","IBM Plex Sans Arabic",sans-serif;font-size:32px;font-weight:800;color:var(--blue)}
+  .fact .lbl{color:var(--muted);font-size:14px;font-weight:600}
+
+  /* Form */
+  .signup{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start}
+  @media (max-width:820px){.signup{grid-template-columns:1fr}}
+  .perks{list-style:none;padding:0;margin:28px 0 0}
+  .perks li{padding:9px 0;padding-inline-start:34px;position:relative;font-weight:500}
+  .perks li::before{content:"✓";position:absolute;inset-inline-start:0;top:9px;width:22px;height:22px;border-radius:50%;background:var(--blue);color:var(--white);font-size:13px;display:grid;place-items:center;font-weight:700}
+  form,.thanks{border:1px solid var(--line);border-radius:var(--radius);padding:32px;box-shadow:0 12px 32px rgba(13,41,87,.08);background:var(--white)}
+  .field{margin-bottom:18px}
+  label{display:block;font-size:14px;font-weight:700;margin-bottom:7px;color:var(--navy)}
+  input[type=text],input[type=email],input[type=number],select{width:100%;padding:13px 16px;border:1.5px solid #cdd6e3;border-radius:12px;font:inherit;font-size:16px;background:var(--white);color:var(--ink)}
+  input:focus,select:focus{outline:2px solid var(--blue);outline-offset:1px;border-color:var(--blue)}
+  input[type=checkbox]{accent-color:var(--blue);width:17px;height:17px}
+  .checks label{display:flex;gap:10px;align-items:flex-start;font-weight:500;margin:0 0 9px;font-size:15px}
+  .checks input{margin-top:4px;flex:none}
+  .consent{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--muted);margin:20px 0 24px}
+  .consent input{margin-top:3px;flex:none}
+  .consent label{font-weight:400;display:inline;margin:0;color:var(--muted)}
+  form .btn{width:100%}
+  .hidden{display:none !important}
+  .err{color:#b42318;font-size:14px;margin-top:10px}
+  .thanks{text-align:center;padding:52px 32px}
+  .thanks .tick{width:68px;height:68px;border-radius:50%;background:var(--blue);color:var(--white);display:grid;place-items:center;font-size:32px;margin:0 auto 20px}
+
+  /* FAQ */
+  details{border-bottom:1px solid var(--line);padding:20px 0}
+  summary{cursor:pointer;font-weight:700;font-size:17px;list-style:none;color:var(--navy)}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";float:inline-end;color:var(--blue);font-size:24px;line-height:1;font-weight:600}
+  details[open] summary::after{content:"–"}
+  details p{color:var(--muted);margin:10px 0 0}
+
+  footer{background:var(--navy);color:#c3d2ea;padding:34px 0;font-size:14px}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
+  footer a{color:var(--white)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="https://www.exin.com" aria-label="EXIN"><img src="data:image/png;base64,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" alt="EXIN" height="44" onerror="this.replaceWith(document.createTextNode('EXIN'))"></a>
+    <button class="lang-toggle" id="langToggle" type="button">English</button>
+  </div>
+</header>
+
+<div class="hero grid-bg">
+  <div class="wrap">
+    <div class="tag"><span class="tag-a" data-i18n="badge"></span><span class="tag-b" data-i18n="tagB"></span></div>
+    <h1><span data-i18n="h1a"></span> <span class="cert" data-cert></span><br><span class="accent" data-i18n="h1b"></span></h1>
+    <p data-i18n="heroSub"></p>
+    <div class="cta-row">
+      <a class="btn" href="#signup" data-track="cta_hero" data-i18n="ctaHero"></a>
+      <a class="btn btn-outline" id="englishLink" href="#" data-i18n="heroEnglish"></a>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2 data-i18n="whyTitle"></h2>
+    <p class="lead" data-i18n="whyLead"></p>
+    <div class="grid">
+      <div class="card">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
+        <h3 data-i18n="b1t"></h3><p data-i18n="b1d"></p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div>
+        <h3 data-i18n="b3t"></h3><p data-i18n="b3d"></p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 19c0-3 3-5 6-5s6 2 6 5M15 14.5c3 0 6 1.5 6 4.5"/></svg></div>
+        <h3 data-i18n="b4t"></h3><p data-i18n="b4d"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="market">
+  <div class="wrap">
+    <h2 data-i18n="mkTitle"></h2>
+    <p class="lead" data-i18n="mkLead"></p>
+    <div class="grid">
+      <div class="stat"><div class="big" data-i18n="m1n"></div><p data-i18n="m1d"></p></div>
+      <div class="stat"><div class="big" data-i18n="m2n"></div><p data-i18n="m2d"></p></div>
+      <div class="stat"><div class="big" data-i18n="m3n"></div><p data-i18n="m3d"></p></div>
+      <div class="stat"><div class="big" data-i18n="m4n"></div><p data-i18n="m4d"></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="facts">
+  <div class="wrap">
+    <h2 data-i18n="factsTitle"></h2>
+    <p class="lead" data-i18n="factsLead"></p>
+    <div class="grid">
+      <div class="fact"><div class="num" data-fact="questions"></div><div class="lbl" data-i18n="fQuestions"></div></div>
+      <div class="fact"><div class="num" data-fact="duration"></div><div class="lbl" data-i18n="fDuration"></div></div>
+      <div class="fact"><div class="num" data-fact="passMark"></div><div class="lbl" data-i18n="fPass"></div></div>
+      <div class="fact"><div class="num" data-fact="format"></div><div class="lbl" data-i18n="fFormat"></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="signup">
+  <div class="wrap signup">
+    <div>
+      <h2 data-i18n="formTitle"></h2>
+      <p class="lead" style="margin-bottom:0" data-i18n="formLead"></p>
+      <ul class="perks">
+        <li data-i18n="perk1"></li>
+      </ul>
+    </div>
+
+    <div>
+      <form id="interestForm" novalidate>
+        <div class="field">
+          <label for="name" data-i18n="lName"></label>
+          <input type="text" id="name" name="name" required autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="email" data-i18n="lEmail"></label>
+          <input type="email" id="email" name="email" required autocomplete="email" dir="ltr">
+        </div>
+        <div class="field">
+          <label for="country" data-i18n="lCountry"></label>
+          <select id="country" name="country" required></select>
+        </div>
+        <div class="field">
+          <label for="type" data-i18n="lType"></label>
+          <select id="type" name="type">
+            <option value="individual" data-i18n="tInd"></option>
+            <option value="government" data-i18n="tGov"></option>
+            <option value="provider" data-i18n="tCo"></option>
+            <option value="training_partner" data-i18n="tTp"></option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="funding" data-i18n="lFunding"></label>
+          <select id="funding" name="funding">
+            <option value="self" data-i18n="fSelf"></option>
+            <option value="employer" data-i18n="fEmp"></option>
+            <option value="hrdf_gov" data-i18n="fHrdf"></option>
+            <option value="unsure" data-i18n="fUnsure" selected></option>
+          </select>
+        </div>
+        <div class="consent">
+          <input type="checkbox" id="consent" name="consent" required>
+          <label for="consent"><span data-i18n="consent"></span> <a id="privacyLink" href="#" target="_blank" rel="noopener" data-i18n="privacy"></a>.</label>
+        </div>
+        <button class="btn" type="submit" data-i18n="submit"></button>
+        <div class="err hidden" id="formErr" role="alert"></div>
+      </form>
+
+      <div class="thanks hidden" id="thanks" role="status">
+        <div class="tick">✓</div>
+        <h2 data-i18n="thanksTitle"></h2>
+        <p class="lead" style="margin:0 auto" data-i18n="thanksBody"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr"></span> EXIN</span>
+    <span><a href="https://www.exin.com">exin.com</a> · <a id="privacyFooter" href="#" data-i18n="privacy"></a></span>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   CONFIG — edit these before going live
+   ============================================================ */
+const CONFIG = {
+  certName:   { ar: "EXIN SIAM™ Foundation", en: "EXIN SIAM™ Foundation" },
+  facts: {
+    questions: { ar: "40",        en: "40" },
+    duration:  { ar: "60 دقيقة",  en: "60 min" },
+    passMark:  { ar: "62%",       en: "62%" },
+    format:    { ar: "اختيارات متعددة", en: "Multiple choice" }
+  },
+  englishPageUrl: "https://www.exin.com/business-service-management/exin-siam/exin-siam-foundation-based-on-the-scopism-siam-bok-v3/",      // link to the existing English certification page
+  privacyUrl:     "https://www.exin.com/privacy-policy/",      // EXIN privacy policy URL
+  formEndpoint:   "https://script.google.com/macros/s/AKfycby4Rr-g9cfDuysK3mTL7O5LH_1ptY0jI3DDYYOhnVZC-Vh6gQbvWMIA69L5fpuEqxgz/exec",                          // Google Apps Script web app that saves sign-ups to the "SIAM Arabic interest registrations" sheet.
+  defaultLang:    "ar"
+};
+
+const T = {
+  ar: {
+    badge:"قريبًا", tagB:"",
+    h1a:"شهادة", h1b:"قريبًا بدعم اللغة العربية.",
+    heroSub:"تعلّم كيفية إدارة وتنظيم الخدمات بالتعاون مع فرق العمل الداخلية ومزوّدي الخدمات الخارجيين، بما في ذلك مزوّدو الخدمات السحابية، وفقًا لـ Scopism SIAM BoK V3، باللغة العربية. سجّل اهتمامك لتكون أول من يعلم بموعد الإطلاق.",
+    ctaHero:"أبلغني عند الإطلاق",
+    heroEnglish:"احجز الامتحان بالإنجليزية الآن",
+    whyTitle:"لماذا النسخة العربية؟",
+    whyLead:"للمختصين في إدارة خدمات تقنية المعلومات، والخبراء، والاستشاريين، وصنّاع القرار، والجهات الحكومية، ومقدمي الخدمات والمتكاملين.",
+    b1t:"معترف بها دوليًا", b1d:"نفس المحتوى والمعايير والشهادة كما في النسخة الإنجليزية، وفقًا للإصدار الثالث من مرجع المعرفة SIAM Body of Knowledge (SIAM BoK V3).",
+    b3t:"لبيئات الموردين المتعددين", b3d:"وضوح في الأدوار والمسؤوليات وآليات اتخاذ القرار عبر منظومة الخدمات بأكملها.",
+    b4t:"للجهات الحكومية وفرق العمل", b4d:"اعتمد فريق إدارة الخدمات لديك من خلال تدريب يقدّمه شركاؤنا المعتمدون.",
+    factsTitle:"عن الامتحان", factsLead:"نفس هيكل الامتحان الإنجليزي. لا يتطلب خلفية تقنية متعمقة.",
+    fQuestions:"سؤال", fDuration:"المدة", fPass:"درجة النجاح", fFormat:"نوع الأسئلة",
+    formTitle:"سجّل اهتمامك",
+    formLead:"يستغرق التسجيل أقل من دقيقة، ولا يترتب عليه أي التزام.",
+    perk1:"كن أول من يعلم بموعد الإطلاق",
+    lName:"الاسم الكامل", lEmail:"البريد الإلكتروني", lCountry:"الدولة", lType:"أنا أسجّل بصفتي",
+    tInd:"فرد", tGov:"ممثل عن جهة حكومية", tCo:"ممثل عن شركة", tTp:"شريك تدريب",
+    lFunding:"من سيتحمّل تكلفة الامتحان أو التدريب؟", fSelf:"أنا شخصيًا", fEmp:"جهة العمل", fHrdf:"صندوق تنمية الموارد البشرية (هدف) أو دعم حكومي آخر", fUnsure:"غير متأكد",
+    consent:"أوافق على أن تتواصل معي EXIN بخصوص إطلاق النسخة العربية. اطّلع على", privacy:"سياسة الخصوصية",
+    submit:"أبلغني عند الإطلاق",
+    errRequired:"يرجى تعبئة جميع الحقول المطلوبة والموافقة على سياسة الخصوصية.",
+    errEmail:"يرجى إدخال بريد إلكتروني صحيح.",
+    errSend:"حدث خطأ أثناء الإرسال. يرجى المحاولة مرة أخرى.",
+    thanksTitle:"شكرًا لك!",
+    thanksBody:"سجّلنا اهتمامك، وسنبلغك فور إطلاق النسخة العربية.",
+    mkTitle:"لماذا SIAM، ولماذا الآن في السعودية؟",
+    mkLead:"تعتمد المؤسسات والجهات السعودية في تقديم خدمات تقنية المعلومات على عدد متزايد من الموردين ومزوّدي الخدمات السحابية، وهذه بالضبط المشكلة التي يعالجها SIAM.",
+    m1n:"١٠٫١ مليار دولار", m1d:"نمت عقود تقنية المعلومات الحكومية في السعودية بنسبة 18.75% عام 2024، ومع تزايد عدد الموردين يزداد الطلب على من يُتقن إدارتهم.",
+    m2n:"السحابة أولًا", m2d:"سياسة الحوسبة السحابية أولًا تعني موردين أكثر لكل جهة حكومية، وحاجة أكبر إلى تكاملهم.",
+    m3n:"ISO/IEC 20000-14", m3d:"تعتمد هيئة الحكومة الرقمية معيار ISO/IEC 20000 لإدارة الخدمات، والجزء 14 منه مخصّص لتطبيق SIAM.",
+    m4n:"٥٩٪", m4d:"نسبة السعوديين في وظائف تقنية المعلومات والاتصالات.",
+    countryPlaceholder:"اختر الدولة",
+    toggle:"English"
+  },
+  en: {
+    badge:"Coming soon", tagB:"",
+    h1a:"", h1b:"Coming soon with Arabic support.",
+    heroSub:"Learn to manage and govern services across multiple internal and external service providers, including cloud providers, based on the Scopism SIAM BoK V3 in Arabic. Register your interest to be the first to know when it launches.",
+    ctaHero:"Notify me at launch",
+    heroEnglish:"Book the English exam now",
+    whyTitle:"Why an Arabic version?",
+    whyLead:"For ITSM professionals, experts, consultants, decision-makers, government entities, service providers and integrators.",
+    b1t:"Internationally recognized", b1d:"Same content, standard and certificate as the English exam, based on version 3 of the SIAM Body of Knowledge (SIAM BoK V3).",
+    b3t:"Built for multi-supplier environments", b3d:"Clear roles, responsibilities and governance across your whole service ecosystem.",
+    b4t:"For government entities and teams", b4d:"Certify your service-management team through training delivered by our accredited partners.",
+    factsTitle:"About the exam", factsLead:"Same structure as the English exam. No deep technical background required.",
+    fQuestions:"Questions", fDuration:"Duration", fPass:"Pass mark", fFormat:"Format",
+    formTitle:"Register your interest",
+    formLead:"Takes less than a minute. No commitment.",
+    perk1:"Be the first to know the launch date",
+    lName:"Full name", lEmail:"Email", lCountry:"Country", lType:"I'm registering as",
+    tInd:"An individual", tGov:"A government entity", tCo:"A company / service provider", tTp:"A training partner",
+    lFunding:"Who would pay for the exam or training?", fSelf:"Myself", fEmp:"My employer", fHrdf:"HRDF or other government funding", fUnsure:"Not sure",
+    consent:"I agree that EXIN may contact me about the Arabic launch. See our", privacy:"privacy policy",
+    submit:"Notify me at launch",
+    errRequired:"Please fill in all required fields and accept the privacy policy.",
+    errEmail:"Please enter a valid email address.",
+    errSend:"Something went wrong. Please try again.",
+    thanksTitle:"Thank you!",
+    thanksBody:"We've registered your interest and will let you know as soon as the Arabic version launches.",
+    mkTitle:"Why SIAM, and why now in Saudi Arabia?",
+    mkLead:"Saudi organizations run IT through a growing number of suppliers and cloud providers. That is exactly the problem SIAM solves.",
+    m1n:"$10.1bn", m1d:"Saudi government ICT contracts grew 18.75% in 2024. As supplier numbers rise, so does demand for people who can manage them.",
+    m2n:"Cloud First", m2d:"Cloud-first policy means more providers per government entity, and more need to integrate them.",
+    m3n:"ISO/IEC 20000-14", m3d:"Guidance for applying SIAM within the service-management standard the Digital Government Authority uses.",
+    m4n:"59%", m4d:"Share of ICT jobs held by Saudi nationals.",
+    countryPlaceholder:"Select country",
+    toggle:"العربية"
+  }
+};
+
+const COUNTRIES = [
+  ["SA","السعودية","Saudi Arabia"],["EG","مصر","Egypt"],["AE","الإمارات","United Arab Emirates"],
+  ["QA","قطر","Qatar"],["KW","الكويت","Kuwait"],["BH","البحرين","Bahrain"],["OM","عُمان","Oman"],
+  ["JO","الأردن","Jordan"],["LB","لبنان","Lebanon"],["IQ","العراق","Iraq"],["SY","سوريا","Syria"],
+  ["PS","فلسطين","Palestine"],["YE","اليمن","Yemen"],["LY","ليبيا","Libya"],["TN","تونس","Tunisia"],
+  ["DZ","الجزائر","Algeria"],["MA","المغرب","Morocco"],["SD","السودان","Sudan"],["MR","موريتانيا","Mauritania"],
+  ["OTHER","دولة أخرى","Other"]
+];
+
+/* ---------- Analytics ---------- */
+window.dataLayer = window.dataLayer || [];
+function track(event, data){ window.dataLayer.push(Object.assign({event}, data||{})); }
+
+/* ---------- UTM capture ---------- */
+const params = new URLSearchParams(location.search);
+const utm = {};
+["utm_source","utm_medium","utm_campaign","utm_content","utm_term"].forEach(k=>{ if(params.get(k)) utm[k]=params.get(k); });
+
+/* ---------- Language ---------- */
+let lang = (params.get("lang")==="en" || params.get("lang")==="ar") ? params.get("lang") : CONFIG.defaultLang;
+
+function render(){
+  const t = T[lang];
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang==="ar" ? "rtl" : "ltr";
+  document.querySelectorAll("[data-i18n]").forEach(el=>{ el.textContent = t[el.dataset.i18n] ?? ""; });
+  document.querySelectorAll("[data-cert]").forEach(el=>{ el.textContent = CONFIG.certName[lang]; });
+  document.querySelectorAll("[data-fact]").forEach(el=>{ el.textContent = CONFIG.facts[el.dataset.fact][lang]; });
+  document.getElementById("langToggle").textContent = t.toggle;
+  document.title = lang==="ar" ? `EXIN – ${CONFIG.certName.ar} باللغة العربية | قريبًا` : `EXIN – ${CONFIG.certName.en} in Arabic | Coming soon`;
+
+  const sel = document.getElementById("country"), cur = sel.value;
+  sel.innerHTML = `<option value="" disabled ${cur?"":"selected"}>${t.countryPlaceholder}</option>` +
+    COUNTRIES.map(c=>`<option value="${c[0]}">${lang==="ar"?c[1]:c[2]}</option>`).join("");
+  if(cur) sel.value = cur;
+}
+
+document.getElementById("langToggle").addEventListener("click",()=>{
+  lang = lang==="ar" ? "en" : "ar"; render(); track("language_switch",{lang});
+});
+
+/* ---------- Links ---------- */
+document.getElementById("englishLink").href = CONFIG.englishPageUrl;
+document.getElementById("englishLink").addEventListener("click",()=>track("click_english_exam"));
+["privacyLink","privacyFooter"].forEach(id=>document.getElementById(id).href = CONFIG.privacyUrl);
+document.getElementById("yr").textContent = new Date().getFullYear();
+document.querySelectorAll("[data-track]").forEach(el=>el.addEventListener("click",()=>track(el.dataset.track)));
+
+/* ---------- Form ---------- */
+const form = document.getElementById("interestForm");
+
+let started = false;
+form.addEventListener("focusin",()=>{ if(!started){ started=true; track("form_start"); } });
+
+form.addEventListener("submit", async e=>{
+  e.preventDefault();
+  const t = T[lang], err = document.getElementById("formErr");
+  err.classList.add("hidden");
+  const data = {
+    name: form.name.value.trim(), email: form.email.value.trim(), country: form.country.value,
+    type: form.type.value,
+    funding: form.funding.value,
+    consent: form.consent.checked, lang, page: location.href, submittedAt: new Date().toISOString(), ...utm
+  };
+  if(!data.name || !data.email || !data.country || !data.consent){ err.textContent=t.errRequired; err.classList.remove("hidden"); return; }
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)){ err.textContent=t.errEmail; err.classList.remove("hidden"); return; }
+
+  try{
+    if(CONFIG.formEndpoint){
+      // Google Apps Script web app: sent as text/plain with no-cors (avoids a CORS preflight it can't answer).
+      await fetch(CONFIG.formEndpoint,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(data)});
+    } else {
+      console.log("[demo mode] form data:", data);
+    }
+    track("form_submit",{country:data.country, type:data.type, funding:data.funding});
+    form.classList.add("hidden");
+    document.getElementById("thanks").classList.remove("hidden");
+  }catch(ex){
+    err.textContent=t.errSend; err.classList.remove("hidden");
+  }
+});
+
+track("page_view_landing",{lang, ...utm});
+/* Page view counter: logs one row per visit to the "Views" tab of the registrations sheet */
+if(CONFIG.formEndpoint){
+  try{
+    fetch(CONFIG.formEndpoint,{method:"POST",mode:"no-cors",keepalive:true,headers:{"Content-Type":"text/plain;charset=utf-8"},
+      body:JSON.stringify({event:"view",viewedAt:new Date().toISOString(),lang,referrer:document.referrer||"",...utm})});
+  }catch(e){}
+}
+render();
+</script>
+</body>
+</html>
